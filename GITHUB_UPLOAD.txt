@@ -1,0 +1,14 @@
+GITHUB UPLOAD (run these commands inside the extracted project folder)
+
+1. Create an empty repository on https://github.com/new
+2. Open a terminal in this folder.
+3. Run:
+
+ git init
+ git add .
+ git commit -m "Initial RYZE Flutter project"
+ git branch -M main
+ git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+ git push -u origin main
+
+Replace YOUR_USERNAME and YOUR_REPOSITORY.
